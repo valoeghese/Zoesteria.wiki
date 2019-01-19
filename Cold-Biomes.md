@@ -41,4 +41,4 @@
 <img src="https://i.postimg.cc/Wzb8Prr5/2018-12-21-18-15-32.png" width=400>
 
 # Minor Biomes
-**None of Zoesteria's cold biomes are currently minor biomes!**
+**None of Zoesteria's cold biomes are currently minor biome-types!**
