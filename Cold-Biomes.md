@@ -1,6 +1,6 @@
 ### Zoesteria currently has 11 cold biomes, comprising 3 biome-types.
 
-# Major Biomes
+# Major Biome-Types
 ## Northern Alps
 **Northern Alps has four variants:**
 ### "Northern Alps"
