@@ -122,10 +122,14 @@
 
 |   Villages  | Default Weight |     Added In     |
 |-------------|----------------|------------------|
-|  **false**  |       6        | Public Alpha 1.2 |
+|  **false**  |       4        | Public Alpha 1.2 |
+
 ### "Low Spruce Woodlands"
 <img src="https://i.postimg.cc/5y084wyR/Low-Spruce-Woodlands.png" width=400>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.2 |
 ### "Woodlands Hills"
 <img src="https://i.postimg.cc/wBmfHYZm/Woodlands-Hills.png" width=400>
 
