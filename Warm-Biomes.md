@@ -20,6 +20,10 @@
 ### "High Inhabited Woodlands"
 <img src="https://i.postimg.cc/vH3cdbwd/HIWoodlands.png" width=400>
 
+# Minor Biome Types
+## Orchid Fields
+<img src="https://i.postimg.cc/qRsGM9nD/2018-11-09-20-23-48.png" width=500>
+
 # From Biome-Types in other categories
 ## Type Category: Desert
 ### Wasteland Flats Trees (Wasteland Flats variant)
