@@ -17,6 +17,18 @@
 ### "Forested Canyon Pillars"
 <img src="https://i.postimg.cc/DzsBWRZf/2019-01-01-19-23-32.png" width=400>
 
+## Brushlands
+**Brushlands has four variants: (three Warm and one Desert)**
+### "Brushlands"
+<img src="https://i.postimg.cc/Xq28Sb2L/2019-01-01-19-15-57.png" width=500>
+
+### "Brushlands Hills"
+<img src="https://i.postimg.cc/6Qdf6Rjy/2019-01-01-19-16-49.png" width=400>
+
+### "Dense Brushlands"
+<img src="https://i.postimg.cc/Nf589ZCh/2019-01-01-19-22-45.png" width=400>
+
+### The fourth brushlands variant is under [Desert Biomes](https://github.com/valoeghese/Zoesteria/wiki/Desert-Biomes)
 ## Grasslands
 **Grasslands has four variants:**
 ### "Lowlands"
