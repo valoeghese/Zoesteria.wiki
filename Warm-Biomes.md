@@ -127,17 +127,30 @@
 ### "Low Spruce Woodlands"
 <img src="https://i.postimg.cc/5y084wyR/Low-Spruce-Woodlands.png" width=400>
 
-|   Villages  | Default Weight |     Added In     |
-|-------------|----------------|------------------|
-|  **false**  |       6        | Public Alpha 1.2 |
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       2        |
+
 ### "Woodlands Hills"
 <img src="https://i.postimg.cc/wBmfHYZm/Woodlands-Hills.png" width=400>
+
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       4        |
 
 ### "High Woodlands"
 <img src="https://i.postimg.cc/90FYD681/High-Woodlands.png" width=400>
 
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       4        |
+
 ### "High Inhabited Woodlands"
 <img src="https://i.postimg.cc/vH3cdbwd/HIWoodlands.png" width=400>
+
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **true**   |       2        |
 
 # Minor Biome Types
 ## Archipelago
