@@ -90,7 +90,8 @@
 
 |   Villages  | Default Weight |     Added In     |
 |-------------|----------------|------------------|
-|  **false**  |       6        | Public Alpha 1.2 |
+|  **true**   |       3        | Public Alpha 1.2 |
+
 ## Grassy Wetlands
 **Grassy Wetlands has two variants:**
 ### "Grassy Fen"
