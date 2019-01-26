@@ -1,7 +1,7 @@
 ### Zoesteria currently has something.
 # Major Biome Types
 ## Grasslands
-**Grasslands has three variants:**
+**Grasslands has four variants:**
 ### "Lowlands"
 <img src="https://i.postimg.cc/C5LvCbrK/Lowlands.png" width=500>
 
@@ -14,8 +14,16 @@
 ### "Highlands"
 <img src="https://i.postimg.cc/rpNChKrR/Highlands.png" width=400>
 
+## Grassy Wetlands
+**Grassy Wetlands has two variants:**
+### "Grassy Fen"
+<img src="https://i.postimg.cc/tJWP1NPq/2018-12-24-13-11-17.png" width=500>
+
+### "Grassy Marshland"
+<img src="https://i.postimg.cc/1ttH2sw5/Grassy-Marshland.png" width=500>
+
 ## Woodlands
-**Woodlands has three variants:**
+**Woodlands has six variants:**
 ### "Low Woodlands"
 <img src="https://i.postimg.cc/76CxqhDN/Low-Woodlands.png" width=500>
 
