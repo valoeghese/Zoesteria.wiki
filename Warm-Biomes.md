@@ -4,3 +4,23 @@
 **Woodlands has three variants:**
 ### "Low Woodlands"
 <img src="https://i.postimg.cc/76CxqhDN/Low-Woodlands.png" width=500>
+
+### "Low Tall Woodlands"
+<img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
+
+### "Low Spruce Woodlands"
+<img src="https://i.postimg.cc/5y084wyR/Low-Spruce-Woodlands.png" width=400>
+
+### "Woodlands Hills"
+<img src="https://i.postimg.cc/wBmfHYZm/Woodlands-Hills.png" width=400>
+
+### "High Woodlands"
+<img src="https://i.postimg.cc/90FYD681/High-Woodlands.png" width=400>
+
+### "High Inhabited Woodlands"
+<img src="https://i.postimg.cc/vH3cdbwd/HIWoodlands.png" width=400>
+
+# Biomes of Biome-Types with other categories
+## Type Category: Desert
+### Wasteland Flats Trees
+<img src="https://i.postimg.cc/FFW20MZh/2018-12-28-21-36-44.png" width=400>
