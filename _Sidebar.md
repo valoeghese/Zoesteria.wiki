@@ -6,4 +6,4 @@
 
 [Warm Biomes&nbsp;&nbsp;<img src="https://i.postimg.cc/MGmg06bs/f.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Warm-Biomes)
 
-[Desert Biomes&nbsp;<img src="https://i.postimg.cc/25mTdgwT/1-To-pay-respects.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Desert-Biomes)
+[Desert Biomes&nbsp;&nbsp;<img src="https://i.postimg.cc/25mTdgwT/1-To-pay-respects.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Desert-Biomes)
