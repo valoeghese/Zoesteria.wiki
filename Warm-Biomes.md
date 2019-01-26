@@ -1,5 +1,22 @@
 ### Zoesteria currently has something.
 # Major Biome Types
+## Bushlands
+**Bushlands has four variants:**
+### "Bush"
+<img src="https://i.postimg.cc/QdYqnhBd/2019-01-01-19-17-43.png" width=500>
+
+### "Bushland Hills"
+<img src="https://i.postimg.cc/FK2VNpVt/2019-01-01-19-18-20.png" width=400>
+
+### "Forested Canyon Plateau"
+<img src="https://i.postimg.cc/fRycdpHn/2019-01-01-19-20-15.png" width=400>
+
+### "Forested Canyon Plateau M"
+<img src="https://i.postimg.cc/5ypP4vtw/2019-01-01-19-22-10.png" width=400>
+
+### "Forested Canyon Pillars"
+<img src="https://i.postimg.cc/DzsBWRZf/2019-01-01-19-23-32.png" width=400>
+
 ## Grasslands
 **Grasslands has four variants:**
 ### "Lowlands"
