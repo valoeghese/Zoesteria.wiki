@@ -5,6 +5,7 @@
 **Northern Alps has four variants:**
 ### "Northern Alps"
 <img src="https://i.postimg.cc/SR6bKzPc/Northern-Alps.png" width=500>
+
 | Villages | Default Weight |
 |----------|----------------|
 | ```java
