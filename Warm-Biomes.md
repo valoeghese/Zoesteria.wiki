@@ -113,9 +113,10 @@
 ### "Low Woodlands"
 <img src="https://i.postimg.cc/76CxqhDN/Low-Woodlands.png" width=500>
 
-|   Villages  | Default Weight |     Added In     |
-|-------------|----------------|------------------|
-|  **false**  |       6        | Public Alpha 1.2 |
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       7        |
+
 ### "Low Tall Woodlands"
 <img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
 
