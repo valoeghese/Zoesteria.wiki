@@ -2,14 +2,18 @@
 # Major Biome Types
 ## Grasslands
 **Grasslands has three variants:**
-### "Low Woodlands"
-<img src="https://i.postimg.cc/76CxqhDN/Low-Woodlands.png" width=500>
+### "Lowlands"
+<img src="https://i.postimg.cc/C5LvCbrK/Lowlands.png width=500>
 
-### "Low Tall Woodlands"
-<img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
+### "Lowlands Chapparal"
+<img src="https://i.postimg.cc/BQPZBzPn/2018-12-21-15-25-32.png" width=400>
 
-### "Low Tall Woodlands"
-<img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
+### "Moorlands"
+<img src="https://i.postimg.cc/8kKwQJnh/Moorlands.png" width=400>
+
+### "Highlands"
+<img src="https://i.postimg.cc/rpNChKrR/Highlands.png" width=400>
+
 ## Woodlands
 **Woodlands has three variants:**
 ### "Low Woodlands"
