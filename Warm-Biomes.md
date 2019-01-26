@@ -1,4 +1,5 @@
-### Zoesteria currently has 23 warm biomes, comprising 9 biome types (one of which is primarily a desert type).
+### Zoesteria currently has 23 warm biomes, comprising 9 biome types
+(one of which is primarily a desert type).
 # Major Biome Types
 ## Bushlands
 **Bushlands has five variants:**
