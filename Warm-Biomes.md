@@ -3,7 +3,7 @@
 ## Grasslands
 **Grasslands has three variants:**
 ### "Lowlands"
-<img src="https://i.postimg.cc/C5LvCbrK/Lowlands.png width=500>
+<img src="https://i.postimg.cc/C5LvCbrK/Lowlands.png" width=500>
 
 ### "Lowlands Chapparal"
 <img src="https://i.postimg.cc/BQPZBzPn/2018-12-21-15-25-32.png" width=400>
