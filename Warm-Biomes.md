@@ -1,7 +1,7 @@
 ### Zoesteria currently has something.
 # Major Biome Types
 ## Bushlands
-**Bushlands has four variants:**
+**Bushlands has five variants:**
 ### "Bush"
 <img src="https://i.postimg.cc/QdYqnhBd/2019-01-01-19-17-43.png" width=500>
 
