@@ -1,4 +1,4 @@
-### Zoesteria something;
+### Zoesteria currently has 9 biomes, comprising 4 biome types;
 (Note, one of these biomes is from primarily a warm biome-type)
 # Major Biome Types
 ## Sand Dunes
