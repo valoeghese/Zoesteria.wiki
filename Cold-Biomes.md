@@ -9,7 +9,7 @@
 |      Villages     | Default Weight |
 |-------------------|----------------|
 | ```java
-     false ``` |     test       |
+|    false ```      |     test       |
 
 ### "Northern Snow Alps"
 <img src="https://i.postimg.cc/zvVRZ8Pm/Northern-Snow-Alps.png" width=400>
