@@ -1,5 +1,5 @@
 ### Zoesteria something;
-(Note, one of these biome types is primarily a desert type)
+(Note, one of these biomes is from primarily a warm biome-type)
 # Major Biome Types
 ## Sand Dunes
 **Sand Dunes has four variants:**
@@ -26,3 +26,4 @@
 ### "Wasteland Flats Oasis"
 <img src="https://i.postimg.cc/7hN8njJk/2019-01-26-19-39-49.png" width=400>
 
+### The fourth Wasteland Flats variant is under [Warm Biomes](https://github.com/valoeghese/Zoesteria/wiki/Warm-Biomes)
