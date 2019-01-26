@@ -4,7 +4,7 @@
 ## Southern Alps
 **Southern Alps has three variants:**
 ### "Southern Alps"
-<img src="https://i.postimg.cc/LsQ3Phgt/Southern-Alps.png" width=500>
+<img src="https://i.postimg.cc/LsQ3Phgt/Southern-Alps.png" width=600>
 
 ### "Extreme Southern Alps"
 <img src="https://i.postimg.cc/zGXhk8r0/ESouth-Alps.png" width=500>
@@ -14,10 +14,10 @@
 
 # Minor Biome Types
 ## Bluff
-<img src="https://i.postimg.cc/X7HCYmRh/Bluff.png" width=500>
+<img src="https://i.postimg.cc/X7HCYmRh/Bluff.png" width=600>
 
 ## Mire
-<img src="https://i.postimg.cc/6pZbVrf9/Mire.png" width=500>
+<img src="https://i.postimg.cc/6pZbVrf9/Mire.png" width=600>
 
 ## Barelands
-<img src="https://i.postimg.cc/Ls7Nh2Rb/2019-01-01-19-15-17.png" width=500>
+<img src="https://i.postimg.cc/Ls7Nh2Rb/2019-01-01-19-15-17.png" width=600>
