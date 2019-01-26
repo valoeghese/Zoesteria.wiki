@@ -97,8 +97,16 @@
 ### "Grassy Fen"
 <img src="https://i.postimg.cc/tJWP1NPq/2018-12-24-13-11-17.png" width=500>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       5        | Public Alpha 1.3 |
+
 ### "Grassy Marshland"
 <img src="https://i.postimg.cc/1ttH2sw5/Grassy-Marshland.png" width=500>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       5        | Public Alpha 1.2 |
 
 ## Woodlands
 **Woodlands has six variants:**
