@@ -14,3 +14,15 @@
 
 ### "Sand Dunes Oasis"
 <img src="https://i.postimg.cc/J4XDz0qx/2018-12-21-15-13-41.png" width=400>
+
+## Wasteland Flats
+**Wasteland Flats has four variants:**
+### "Wasteland Flats"
+<img src="https://i.postimg.cc/dt7LnBty/2019-01-26-19-38-08.png" width=500>
+
+### "Wasteland Flats Slopes"
+<img src="https://i.postimg.cc/Bv83fhkT/2019-01-26-19-47-05.png" width=400>
+
+### "Wasteland Flats Oasis"
+<img src="https://i.postimg.cc/7hN8njJk/2019-01-26-19-39-49.png" width=400>
+
