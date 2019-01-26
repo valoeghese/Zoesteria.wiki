@@ -14,10 +14,10 @@
 
 # Minor Biome Types
 ## Barelands
-<img src="https://i.postimg.cc/Ls7Nh2Rb/2019-01-01-19-15-17.png" width=400>
+<img src="https://i.postimg.cc/Ls7Nh2Rb/2019-01-01-19-15-17.png" width=500>
 
 ## Bluff
 <img src="https://i.postimg.cc/X7HCYmRh/Bluff.png" width=500>
 
 ## Mire
-<img src="https://i.postimg.cc/6pZbVrf9/Mire.png" width=400>
+<img src="https://i.postimg.cc/6pZbVrf9/Mire.png" width=500>
