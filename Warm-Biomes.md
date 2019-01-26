@@ -43,17 +43,33 @@
 ### "Brushlands"
 <img src="https://i.postimg.cc/Xq28Sb2L/2019-01-01-19-15-57.png" width=500>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       7        | Public Alpha 1.4 |
+
 ### "Brushlands Hills"
 <img src="https://i.postimg.cc/6Qdf6Rjy/2019-01-01-19-16-49.png" width=400>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       4        | Public Alpha 1.4 |
+
 ### "Dense Brushlands"
 <img src="https://i.postimg.cc/Nf589ZCh/2019-01-01-19-22-45.png" width=400>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       3        | Public Alpha 1.4 |
 
 ### The fourth brushlands variant is under [Desert Biomes](https://github.com/valoeghese/Zoesteria/wiki/Desert-Biomes)
 ## Grasslands
 **Grasslands has four variants:**
 ### "Lowlands"
 <img src="https://i.postimg.cc/C5LvCbrK/Lowlands.png" width=500>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.2 |
 
 ### "Lowlands Chapparal"
 <img src="https://i.postimg.cc/BQPZBzPn/2018-12-21-15-25-32.png" width=400>
