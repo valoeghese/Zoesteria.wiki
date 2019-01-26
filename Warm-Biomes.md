@@ -106,13 +106,16 @@
 
 |   Villages  | Default Weight |     Added In     |
 |-------------|----------------|------------------|
-|  **false**  |       5        | Public Alpha 1.2 |
+|  **false**  |       5        | Public Alpha 1.3 |
 
 ## Woodlands
 **Woodlands has six variants:**
 ### "Low Woodlands"
 <img src="https://i.postimg.cc/76CxqhDN/Low-Woodlands.png" width=500>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.2 |
 ### "Low Tall Woodlands"
 <img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
 
