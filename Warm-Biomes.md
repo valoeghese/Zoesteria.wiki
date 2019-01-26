@@ -74,12 +74,23 @@
 ### "Lowlands Chapparal"
 <img src="https://i.postimg.cc/BQPZBzPn/2018-12-21-15-25-32.png" width=400>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.3 |
+
 ### "Moorlands"
 <img src="https://i.postimg.cc/8kKwQJnh/Moorlands.png" width=400>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       3        | Public Alpha 1.2 |
 
 ### "Highlands"
 <img src="https://i.postimg.cc/rpNChKrR/Highlands.png" width=400>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.2 |
 ## Grassy Wetlands
 **Grassy Wetlands has two variants:**
 ### "Grassy Fen"
