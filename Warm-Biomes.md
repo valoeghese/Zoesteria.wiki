@@ -156,16 +156,43 @@
 ## Archipelago
 <img src="https://i.postimg.cc/MpNW42NL/2018-12-24-12-27-55.png" width=500>
 
+|   Villages  | Default Weight |      Added In      |
+|-------------|----------------|--------------------|
+|  **false**  |       3        | Public Alpha 1.3.2 |
+
 ## Ghost Forest
 <img src="https://i.postimg.cc/wvtdNfDW/2019-01-01-19-27-51.png" width=500>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       1        | Public Alpha 1.4 |
 
 ## Orchid Fields
 <img src="https://i.postimg.cc/qRsGM9nD/2018-11-09-20-23-48.png" width=500>
 
+|   Villages  | Default Weight |      Added In      |
+|-------------|----------------|--------------------|
+|  **false**  |       6        | Public Alpha 1.1.1 |
+
 ## Tropical Jungle
 <img src="https://i.postimg.cc/dDP007SV/2019-01-01-19-36-02.png" width=500>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.4 |
+
+## Stony Reef
+<img src="https://i.postimg.cc/xCjv8NvP/2019-01-27-11-41-28.png" width=500>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       5        | Public Alpha 1.4 |
 
 # From Biome-Types in other categories
 ## Type Category: Desert
 ### Wasteland Flats Trees (Wasteland Flats variant)
 <img src="https://i.postimg.cc/FFW20MZh/2018-12-28-21-36-44.png" width=400>
+
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       3        | Public Alpha 1.1 |
