@@ -43,8 +43,17 @@
 <img src="https://i.postimg.cc/vH3cdbwd/HIWoodlands.png" width=400>
 
 # Minor Biome Types
+## Archipelago
+<img src="https://i.postimg.cc/MpNW42NL/2018-12-24-12-27-55.png" width=500>
+
+## Ghost Forest
+<img src="https://i.postimg.cc/wvtdNfDW/2019-01-01-19-27-51.png" width=500>
+
 ## Orchid Fields
 <img src="https://i.postimg.cc/qRsGM9nD/2018-11-09-20-23-48.png" width=500>
+
+## Tropical Jungle
+<img src="https://i.postimg.cc/dDP007SV/2019-01-01-19-36-02.png" width=500>
 
 # From Biome-Types in other categories
 ## Type Category: Desert
