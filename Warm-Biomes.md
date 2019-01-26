@@ -20,7 +20,7 @@
 ### "High Inhabited Woodlands"
 <img src="https://i.postimg.cc/vH3cdbwd/HIWoodlands.png" width=400>
 
-# Biomes of Biome-Types with other categories
+# From Biome-Types in other categories
 ## Type Category: Desert
-### Wasteland Flats Trees
+### Wasteland Flats Trees (Wasteland Flats variant)
 <img src="https://i.postimg.cc/FFW20MZh/2018-12-28-21-36-44.png" width=400>
