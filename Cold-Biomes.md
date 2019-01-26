@@ -13,8 +13,16 @@
 ### "Northern Snow Alps"
 <img src="https://i.postimg.cc/zvVRZ8Pm/Northern-Snow-Alps.png" width=400>
 
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       3        |
+
 ### "Northern Subalpine Alps"
 <img src="https://i.postimg.cc/prhyckpR/Northern-Subalpine-Alps.png" width=400>
+
+|   Villages  | Default Weight |
+|-------------|----------------|
+|  **false**  |       4        |
 
 ### "Northern Snow Subalpine Alps"
 <img src="https://i.postimg.cc/x1y8ZXTJ/Northern-Snow-Subalpine-Alps.png" width=400>
