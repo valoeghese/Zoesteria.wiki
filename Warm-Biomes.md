@@ -19,7 +19,7 @@
 <img src="https://i.postimg.cc/DzsBWRZf/2019-01-01-19-23-32.png" width=400>
 
 ## Brushlands
-**Brushlands has four variants: (three Warm and one Desert)**
+**Brushlands has four variants: (three warm and one desert)**
 ### "Brushlands"
 <img src="https://i.postimg.cc/Xq28Sb2L/2019-01-01-19-15-57.png" width=500>
 
