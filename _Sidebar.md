@@ -1,9 +1,9 @@
 # Biomes
 
-[Cold Biomes&nbsp;&nbsp;&nbsp;<img src="https://i.postimg.cc/6qDjRyzS/iu-VRQVPVGQ.jpg" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Cold-Biomes)
+[Cold Biomes&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://i.postimg.cc/6qDjRyzS/iu-VRQVPVGQ.jpg" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Cold-Biomes)
 
-[Cool Biomes&nbsp;&nbsp;&nbsp;<img src="https://i.postimg.cc/vHxr518z/e.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Cool-Biomes)
+[Cool Biomes&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://i.postimg.cc/vHxr518z/e.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Cool-Biomes)
 
-[Warm Biomes <img src="https://i.postimg.cc/MGmg06bs/f.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Warm-Biomes)
+[Warm Biomes&nbsp;&nbsp;<img src="https://i.postimg.cc/MGmg06bs/f.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Warm-Biomes)
 
 [Desert Biomes <img src="https://i.postimg.cc/25mTdgwT/1-To-pay-respects.png" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Desert-Biomes)
