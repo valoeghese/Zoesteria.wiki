@@ -6,9 +6,9 @@
 ### "Northern Alps"
 <img src="https://i.postimg.cc/SR6bKzPc/Northern-Alps.png" width=500>
 
-|   Villages  | Default Weight |
-|-------------|----------------|
-|  **false**  |       5        |
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       5        | Public Alpha 1.1 |
 
 ### "Northern Snow Alps"
 <img src="https://i.postimg.cc/zvVRZ8Pm/Northern-Snow-Alps.png" width=400>
