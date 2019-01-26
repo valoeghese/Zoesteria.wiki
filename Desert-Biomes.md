@@ -27,3 +27,12 @@
 <img src="https://i.postimg.cc/7hN8njJk/2019-01-26-19-39-49.png" width=400>
 
 ### The fourth Wasteland Flats variant is under [Warm Biomes](https://github.com/valoeghese/Zoesteria/wiki/Warm-Biomes)
+
+# Minor Biome Types
+## "Australian Outback"
+<img src="https://i.postimg.cc/9FFgRDb0/Outback.png" width=500>
+
+# From Biome-Types in other categories
+## Type Category: Warm
+### Hot Brushlands (Brushlands variant)
+<img src="https://i.postimg.cc/2yNsn01D/2019-01-26-18-49-48.png" width=400/>
