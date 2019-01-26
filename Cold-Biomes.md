@@ -1,4 +1,4 @@
-### Zoesteria currently has 3 cold biome types, encompassing 11 cold biomes.
+### Zoesteria currently has 11 cold biomes, distributed into 3 cold biome types.
 
 # Major Biome Types
 ## Northern Alps
@@ -15,6 +15,17 @@
 ### "Northern Snow Subalpine Alps"
 <img src="https://i.postimg.cc/x1y8ZXTJ/Northern-Snow-Subalpine-Alps.png" width=400>
 
+## Snow Rocks
+**Snow Rocks has three variants:**
+### "Snow Rocks"
+<img src="https://i.postimg.cc/BnvrCLVc/2018-12-21-18-13-21.png" width=500>
+
+### "Snow Rocks Mountains"
+<img src="https://i.postimg.cc/yNcvh7sy/2018-12-21-18-14-34.png" width=400>
+
+### "Snow Rocks Plateau"
+<img src="https://i.postimg.cc/Wzb8Prr5/2018-12-21-18-15-32.png" width=400>
+
 ## White Woods
 **White Woods has four variants:**
 ### "White Woods"
@@ -28,17 +39,6 @@
 
 ### "White Oaks Hills"
 <img src="https://i.postimg.cc/3RD7F4Wb/2018-12-21-18-11-42.png" width=400>
-
-## Snow Rocks
-**Snow Rocks has three variants:**
-### "Snow Rocks"
-<img src="https://i.postimg.cc/BnvrCLVc/2018-12-21-18-13-21.png" width=500>
-
-### "Snow Rocks Mountains"
-<img src="https://i.postimg.cc/yNcvh7sy/2018-12-21-18-14-34.png" width=400>
-
-### "Snow Rocks Plateau"
-<img src="https://i.postimg.cc/Wzb8Prr5/2018-12-21-18-15-32.png" width=400>
 
 # Minor Biome Types
 **None of Zoesteria's cold biomes are currently minor biome-types!**
