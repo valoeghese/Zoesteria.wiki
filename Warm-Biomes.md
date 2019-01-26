@@ -120,6 +120,9 @@
 ### "Low Tall Woodlands"
 <img src="https://i.postimg.cc/1XDn2WdR/2018-12-18-19-40-48.png" width=400>
 
+|   Villages  | Default Weight |     Added In     |
+|-------------|----------------|------------------|
+|  **false**  |       6        | Public Alpha 1.2 |
 ### "Low Spruce Woodlands"
 <img src="https://i.postimg.cc/5y084wyR/Low-Spruce-Woodlands.png" width=400>
 
