@@ -3,6 +3,7 @@
 
 * [Home](https://github.com/valoeghese/Zoesteria/wiki)
 * [Trees and Plants](https://github.com/valoeghese/Zoesteria/wiki/Trees-and-Plants)
+* [Soils](https://github.com/valoeghese/Zoesteria/wiki/Soils)
 ## Biomes
 
 * [Cold Biomes&nbsp;&nbsp;<img src="https://i.postimg.cc/6qDjRyzS/iu-VRQVPVGQ.jpg" width=14px/>](https://github.com/valoeghese/Zoesteria/wiki/Cold-Biomes)
