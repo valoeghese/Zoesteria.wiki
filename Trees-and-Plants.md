@@ -17,6 +17,8 @@
 ## Manuka Tree
 <img src="https://i.postimg.cc/xCDvcqPF/2019-01-27-18-32-07.png" width=500 />
 
+
+(Outdated image, now has custom leaves and sapling)
 ### Found in
 * Bush
 * Bushland Hills
@@ -30,11 +32,17 @@
 ### Found in
 * Archipelago
 * Sand Dunes Oasis
-* Stony Reef
 * Wasteland Flats Oasis
 
 ## Oasis Tree
 <img src="https://i.postimg.cc/43CPh8f5/2019-01-27-18-36-16.png" width=500 />
+
+## Ocean Palm
+<img src="https://i.postimg.cc/cLh27yzm/2019-01-27-18-31-49.png" width=500 />
+
+### Found in
+* Archipelago
+* Stony Reef
 
 ### Found in
 * Wasteland Flats Oasis
@@ -81,7 +89,4 @@
 
 ## Hickory Tree
 ## Island Palm
-## Ocean Palm
-<img src="https://i.postimg.cc/cLh27yzm/2019-01-27-18-31-49.png" width=500 />
-
-**Will Replace the Oasis palm in some biomes**
+**Will Replace the Oasis palm in Archipelagos**
