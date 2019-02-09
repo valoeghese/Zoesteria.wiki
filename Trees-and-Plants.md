@@ -58,9 +58,6 @@
 * Stony Reef
 * Beach (Past x=1255, between z=-1520 and 1520)
 
-### Found in
-* Wasteland Flats Oasis
-
 ## Pohutukawa Tree [Small]
 <img src="https://i.postimg.cc/bNC11mTn/2019-01-27-18-32-49.png" width=500 />
 
