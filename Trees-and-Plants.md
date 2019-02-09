@@ -106,6 +106,9 @@
 
 # Upcoming
 
+## Grove Pine
 ## Hickory Tree
+## Horoeka
 ## Island Palm
 **Will Replace the Oasis palm in Archipelagos**
+## Kahikatea
