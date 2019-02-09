@@ -47,6 +47,9 @@
 ## Oasis Tree
 <img src="https://i.postimg.cc/43CPh8f5/2019-01-27-18-36-16.png" width=500 />
 
+### Found in
+* Wasteland Flats Oasis
+
 ## Ocean Palm
 <img src="https://i.postimg.cc/cLh27yzm/2019-01-27-18-31-49.png" width=500 />
 
