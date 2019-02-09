@@ -8,6 +8,16 @@
 ### Found in
 * Bluff
 
+## Fallen Log
+<img src="https://i.postimg.cc/s24QKkGc/2019-02-09-20-19-24.png" width=500 />
+
+### Found in
+* Low Woodlands
+* Woodlands Hills
+* High Woodlands
+* High Inhabited Woodlands
+* Low Spruce Woodlands
+
 ## Ghost Tree
 <img src="https://i.postimg.cc/gkZGKJyK/2019-01-27-18-33-45.png" width=500 />
 
@@ -81,13 +91,17 @@
 * Hot Brushlands
 
 ## Small Bush
-<img src="https://i.postimg.cc/zXNmY4yW/2019-02-09-20-19-01.png" width=300 />
-<img src="https://i.postimg.cc/zXNmY4yW/2019-02-09-20-19-01.png" width=300 />
+<img src="https://i.postimg.cc/L5RxGKx8/2019-02-09-20-30-29.png" width=300 />
+<img src="https://i.postimg.cc/QtgbQYjG/2019-02-09-20-30-39.png" width=300 />
+<img src="https://i.postimg.cc/SKC74122/2019-02-09-20-21-09.png" width=300 />
+
+### Found in
+* Many places, typically forested areas
 
 ## Spinifex [small and large]
 <img src="https://i.postimg.cc/hv3b4sZV/2019-01-27-18-38-51.png" width=500 />
 
-## Found in
+### Found in
 * Beach
 
 # Upcoming
