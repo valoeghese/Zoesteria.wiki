@@ -43,6 +43,7 @@
 ### Found in
 * Archipelago
 * Stony Reef
+* Beach (Past x=1255, between z=-1520 and 1520)
 
 ### Found in
 * Wasteland Flats Oasis
@@ -78,6 +79,10 @@
 * Brushlands Hills
 * Dense Brushlands
 * Hot Brushlands
+
+## Small Bush
+<img src="https://i.postimg.cc/zXNmY4yW/2019-02-09-20-19-01.png" width=300 />
+<img src="https://i.postimg.cc/zXNmY4yW/2019-02-09-20-19-01.png" width=300 />
 
 ## Spinifex [small and large]
 <img src="https://i.postimg.cc/hv3b4sZV/2019-01-27-18-38-51.png" width=500 />
