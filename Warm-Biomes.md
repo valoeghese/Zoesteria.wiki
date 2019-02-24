@@ -154,7 +154,7 @@
 
 # Minor Biome Types
 ## Archipelago
-<img src="https://i.postimg.cc/MpNW42NL/2018-12-24-12-27-55.png" width=500>
+<img src="https://i.postimg.cc/x8p09N98/2019-02-25-11-07-34.png" width=500>
 
 |   Villages  | Default Weight |      Added In      |
 |-------------|----------------|--------------------|
