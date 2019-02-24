@@ -81,6 +81,9 @@
 * Mire
 * Wasteland Flats Trees
 
+## Tall Oak
+<img src="https://i.postimg.cc/nVWHBsvd/2019-02-24-17-50-47.png" width=500 />
+
 # List of Grasses and Bushes
 
 ## Brush
