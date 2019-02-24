@@ -24,25 +24,21 @@
 ### Found in
 * Ghost Forest
 
+## Island Palm
+<img src="https://i.postimg.cc/MGm7fmRj/2019-02-24-17-19-25.png" width=500 />
+
+### Found in
+* Archipelago
+
 ## Manuka Tree
-<img src="https://i.postimg.cc/xCDvcqPF/2019-01-27-18-32-07.png" width=500 />
+<img src="https://i.postimg.cc/d0P6y0xg/2019-02-24-17-16-11.png" width=500 />
 
-
-(Outdated image, now has custom leaves and sapling)
 ### Found in
 * Bush
 * Bushland Hills
 * Forested Canyon Pillars
 * Forested Canyon Plateau
 * Forested Canyon Plateau M
-
-## Oasis Palm
-<img src="https://i.postimg.cc/k58jj01z/2019-01-27-18-36-52.png" width=500 />
-
-### Found in
-* Archipelago
-* Sand Dunes Oasis
-* Wasteland Flats Oasis
 
 ## Oasis Tree
 <img src="https://i.postimg.cc/43CPh8f5/2019-01-27-18-36-16.png" width=500 />
@@ -69,6 +65,14 @@
 
 ### Found in
 * Beach (Past x=1200, z=1500)
+
+## Queen Palm
+<img src="https://i.postimg.cc/rm9fcLg3/2019-02-24-17-20-21.png" width=500 />
+
+### Found in
+* Archipelago
+* Sand Dunes Oasis
+* Wasteland Flats Oasis
 
 ## Stripped Oak Tree
 <img src="https://i.postimg.cc/DyT7BhCk/2019-01-27-18-34-27.png" width=500 />
@@ -106,10 +110,12 @@
 
 # Upcoming
 
+## Bur Oak
+## Brazil Nut Tree
+## Cycads
 ## Grove Pine
 ## Hickory Tree
 ## Horoeka
-## Island Palm
-**Will Replace the Oasis palm in Archipelagos**
 ## Kahikatea
+## Peach Tree
 ## Priarie Grass
