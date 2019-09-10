@@ -34,7 +34,7 @@
 ## Wasteland Flats
 **Wasteland Flats has four variants:**
 ### "Wasteland Flats"
-<img src="https://i.postimg.cc/dt7LnBty/2019-01-26-19-38-08.png" width=500>
+<img src="https://i.postimg.cc/kMvDV6Gs/2019-07-12-20-52-35.png" width=500>
 
 |   Villages  | Default Weight |     Added In     |
 |-------------|----------------|------------------|
