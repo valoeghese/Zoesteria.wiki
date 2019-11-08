@@ -114,6 +114,8 @@
 
 # Upcoming
 
+The 1.12 version of Zoesteria is mostly discontinued. See note on "Upcoming biomes" page.
+
 ## Bur Oak
 ## Brazil Nut Tree
 ## Cycads
