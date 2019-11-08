@@ -25,6 +25,7 @@
 * Ghost Forest
 
 ## Island Palm
+(outdated textures in screenshot)
 <img src="https://i.postimg.cc/MGm7fmRj/2019-02-24-17-19-25.png" width=500 />
 
 ### Found in
