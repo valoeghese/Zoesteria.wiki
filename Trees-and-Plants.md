@@ -67,12 +67,11 @@
 * Beach (Past x=1200, z=1500)
 
 ## Queen Palm
+(outdated textures in screenshot)
 <img src="https://i.postimg.cc/rm9fcLg3/2019-02-24-17-20-21.png" width=500 />
 
 ### Found in
-* Archipelago
-* Sand Dunes Oasis
-* Wasteland Flats Oasis
+* Jungle
 
 ## Stripped Oak Tree
 <img src="https://i.postimg.cc/DyT7BhCk/2019-01-27-18-34-27.png" width=500 />
